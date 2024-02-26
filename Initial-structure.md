@@ -15,7 +15,7 @@ Naming and relationships (via [nomnoml](https://nomnoml.com/)) to be potentially
 
 ## Thoughts
 
-- Should objects retain creator/updater?
-- Should changes be tracked (e.g. PaperTrail)?
+- Should objects track creator/updater?
+  - Changes be tracked (e.g. PaperTrail)?
 - Sections are likely to have a lot of duplication (e.g. 4Ls)
-- Topics might have some duplication
+  - Topics might have some duplication
