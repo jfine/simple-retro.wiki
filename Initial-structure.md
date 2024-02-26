@@ -1,5 +1,3 @@
-# Initial Structure
-
 ## Overview
 
 Naming and relationships (via [nomnoml](https://nomnoml.com/)) to be potentially redefined but essentially a minimum viable structure to test with and build from.
